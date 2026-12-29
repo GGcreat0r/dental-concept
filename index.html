@@ -7,10 +7,12 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Концепт редизайна ЭстетикАрт (не официальный сайт)</title>
 <link rel="icon" href="data:,">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap">
 <style>
+/* Шрифт лежит рядом с сайтом, чтобы не зависеть от серверов Google */
+@font-face { font-family: Onest; src: url(fonts/onest-cyrillic.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+301, U+400-4FF, U+2116; }
+@font-face { font-family: Onest; src: url(fonts/onest-latin.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-201E, U+2022, U+2026; }
+@font-face { font-family: Onest; src: url(fonts/onest-ruble.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+20BD; }
+
 /* Цвета и общие размеры. Чтобы перекрасить сайт, достаточно поменять значения здесь */
 :root {
   --ink: #0B2B45;
